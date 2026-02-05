@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm transparent-navbar">
+        <div class="container-fluid px-5">
+            <a class="navbar-brand" href="#">
+                <img class="navbar-image" src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-logo-img.png">
+            </a>
+            <button class="navbar-toggler alignment" type="button" data-toggle="collapse" data-target="#navNavAltMarkup">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navNavAltMarkup">
+                <div class="navbar-nav ml-auto">
+                    <a class="nav-link active" href="#home">Home</a>
+                    <a class="nav-link" href="#features">Features</a>
+                    <a class="nav-link" href="#kit">VR Kit</a>
+                    <a class="nav-link" href="#products">Products</a>
+                    <a class="nav-link" href="#blogs">Blogs</a>
+                </div>
+            </div>
+            <button class="cart-button" id="cart-button" onclick="toggleCart()"><i class="nav-link fas fa-cart-shopping" style="font-size: 24px; color: #000;"></i></button>
+        </div>
+    </nav>
+
+    <div id="home" class="banner-section d-flex flex-column justify-content-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="main-content-heading mb-3">The Revolution in Virtual Reality</h1>
+                    <button class="btn btn-primary main-content-button"><a href="#features" class="text-white text-decoration-none">View More</a></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="features" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading">Features</h1>
+                </div>
+                <div class="col-12 col-md-4 text-center p-4">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/easy-connect-img.png" class="feature-image" />
+                    <h1 class="content-heading">Easy to connect</h1>
+                    <p class="content-para">Immerse yourself and interact with 3D worlds seamlessly.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center p-4">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-capability-img.png" class="feature-image" />
+                    <h1 class="content-heading">VR Capability</h1>
+                    <p class="content-para">High-performance tracking for a realistic sensory experience.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center p-4">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/video-games-img.png" class="feature-image" />
+                    <h1 class="content-heading">Video games</h1>
+                    <p class="content-para">Play the most demanding titles with fluid precision.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="kit" class="pt-5 pb-5 bg-light-blue">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading">Included VR Kit</h1>
+                </div>
+                <div class="col-12 col-md-4 text-center mt-3">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-kit-1-img.png" class="kit-image mb-2" />
+                    <p class="kit-text">Two Touch Controllers</p>
+                </div>
+                <div class="col-12 col-md-4 text-center mt-3">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-kit-2-img.png" class="kit-image mb-2" />
+                    <p class="kit-text">VR Headset</p>
+                </div>
+                <div class="col-12 col-md-4 text-center mt-3">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-kit-3-img.png" class="kit-image mb-2" />
+                    <p class="kit-text">Charging Cable</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="products" class="pt-5 pb-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading">Products</h1>
+                </div>
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="product-card product-1 d-flex flex-column justify-content-end p-4">
+                        <h1 class="product-title">VR Headset</h1>
+                        <p class="product-price">Rs 75,000</p>
+                        <button class="btn btn-outline-light buy-button" id="vr-headset" onclick="addHeadsetToCart()">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="product-card product-2 d-flex flex-column justify-content-end p-4">
+                        <h1 class="product-title">VR Combo Pack</h1>
+                        <p class="product-price">Rs 90,000</p>
+                        <button class="btn btn-outline-light buy-button" id="vr-combo" onclick="addComboPackToCart()">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="blogs" class="pt-5 pb-5 bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-heading">Trending Blogs</h1>
+                </div>
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card shadow border-0">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-trending-blogs-1-img.png" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="text-muted">Amazon</h6>
+                            <p class="blog-description">A new way to see the world. It is a simulated experience completely different from reality.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card shadow border-0">
+                        <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-trending-blogs-2-img.png" class="card-img-top" />
+                        <div class="card-body">
+                            <h6 class="text-muted">Amazon</h6>
+                            <p class="blog-description">Experience the future of entertainment with immersive VR technology and hardware.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="cart-tab close" id="cart-tab">
+        <div style="display:flex">
+            <button class="btn btn-outline-dark close-button" onclick="toggleCart()">&larr;</button>
+            <h1 class="cart-heading">Your Cart</h1>
+
+        </div>
+        
+        <div class="items-list">
+            <div class="vr-headset" id="vr-headset-1">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-img.png" class="cart-item-image" />
+                <div> 
+                    <p class="item-name">VR Headset</p>
+                    <p class="item-price">Rs 75,000</p>
+                </div>
+                <div class="quantity-controller">
+                    <button class="cart-button" onclick="decreaseHeadsetQuantity()"><span>-</span></button>
+                    <span class="item-quantity" id="headset-count">1</span>
+                    <button class="cart-button" onclick="increaseHeadsetQuantity()"><span>+</span></button>
+                </div>
+            </div>
+            <div class="vr-headset-combo" id="vr-headset-2">
+                <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/vr-products-headset-with-controllers-img.png" class="cart-item-image" />
+                <div> 
+                    <p class="item-name">VR combo pack</p>
+                    <p class="item-price">Rs 90,000</p>
+                </div>
+                <div class="quantity-controller">
+                    <button class="cart-button" onclick="decreaseComboQuantity()"><span>-</span></button>
+                    <span class="item-quantity" id="combo-count">1</span>
+                    <button class="cart-button" onclick="increaseComboQuantity()"><span>+</span></button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-bottom-card">
+            <p class="total-amount-text" style="text-align: center;">Total = Rs <span id="total-amount">0</span></p>
+            <button class="checkout-button">Checkout</button>
+        </div>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
